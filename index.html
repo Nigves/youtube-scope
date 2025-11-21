@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gizlilik Politikası - N8N</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height:1.6; color:#222; padding:24px; max-width:900px; margin:0 auto;}
+    h1,h2,h3{color:#111}
+    a { color: #1a73e8; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .small { font-size:0.95rem; color:#555; }
+    footer { margin-top:36px; padding-top:12px; border-top:1px solid #eee; color:#666; font-size:0.9rem; }
+    .section { margin-bottom:22px; }
+    code { background:#f5f5f5; padding:2px 6px; border-radius:4px; font-family:monospace; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Gizlilik Politikası</h1>
+    <p class="small">Son güncelleme: 21 Kasım 2025</p>
+  </header>
+
+  <section class="section">
+    <p>Bu Gizlilik Politikası, <strong>Sevgin ONBAŞI</strong> (“biz”, “bizim”, “uygulama”) tarafından sağlanan n8n tabanlı otomasyon aracının nasıl veri topladığı, kullandığı ve koruduğu hakkında bilgi verir. Bu uygulama özellikle kendi YouTube kanalınıza programlı video yüklemeleri yapmak için tasarlanmıştır.</p>
+  </section>
+
+  <section class="section">
+    <h2>Topladığımız Bilgiler</h2>
+    <p>Uygulama aşağıdaki türde bilgileri toplayabilir veya erişebilir:</p>
+    <ul>
+      <li><strong>Kimlik doğrulama bilgileri:</strong> Google OAuth ile alınan temel profil bilgileri (e-posta adresi, Google hesap kimliği, açık profil bilgileri). Bu bilgiler yalnızca kimlik doğrulama ve yetkilendirme amacıyla kullanılır.</li>
+      <li><strong>Uygulama verileri:</strong> Yüklenecek video dosyaları, video başlığı, açıklama, kategori ve bölge kodu gibi video ile ilgili girdiler. Bu veriler yalnızca yükleme süreci için kullanılır.</li>
+      <li><strong>Sunucu ve teknik günlükler:</strong> Hostinger VPS üzerinde çalışan uygulama, hata ve erişim günlükleri (sunucu IP'si, zaman damgası, hata mesajları vb.) toplayabilir. Bu veriler uygulama bakım ve hata giderme amaçlıdır.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Veri Toplama Şekli</h2>
+    <p>Veriler şu yollarla toplanır:</p>
+    <ul>
+      <li>Kullanıcı tarafından n8n arayüzü üzerinden sağlanan girdiler (video dosyası, metin alanları vb.).</li>
+      <li>Google OAuth aracılığıyla izin verilen temel profil alanları.</li>
+      <li>Sunucu tarafında otomatik olarak üretilen erişim ve hata günlükleri.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Verilerin Kullanım Amaçları</h2>
+    <p>Toplanan bilgiler şu amaçlarla kullanılır:</p>
+    <ul>
+      <li>Google OAuth ile güvenli kimlik doğrulama ve YouTube API üzerinden video yükleme işlemlerinin yürütülmesi.</li>
+      <li>Uygulama hatalarını tespit etme, bakım ve performans iyileştirmeleri.</li>
+      <li>Kullanıcı isteğine bağlı olarak yalnızca ilgili YouTube kanalına içerik yüklemek.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Veri Saklama Süresi</h2>
+    <p>Giriş için kullanılan OAuth token’ları Google tarafından yönetilir ve süresi dolduğunda yenilenir ya da iptal edilir. Uygulama sunucusundaki günlükler ve geçici yükleme verileri, yalnızca sorun giderme ve işlem takibi amaçlı olarak sınırlı süre (ör. 30–90 gün) saklanır. Uzun süreli saklama yapılacaksa bu açıkça belirtilir ve kullanıcının onayı alınır.</p>
+  </section>
+
+  <section class="section">
+    <h2>Veri Güvenliği</h2>
+    <p>Verilerinizi korumak için endüstri standartlarında güvenlik önlemleri uygularız:</p>
+    <ul>
+      <li>OAuth kimlik bilgileri güvenli şekilde saklanır (çerezler/oturumlar ya da n8n credential mekanizması üzerinden).</li>
+      <li>Sunucu bağlantıları mümkün olduğunca TLS/HTTPS üzerinden yapılır.</li>
+      <li>Sunucu erişimleri sınırlandırılır ve yalnızca yetkili kişiler tarafından yönetilir.</li>
+    </ul>
+    <p>Ancak hiçbir sistem tamamen güvenli değildir — olası riskleri en aza indirmek için düzenli güncelleme ve izlemler yapılır.</p>
+  </section>
+
+  <section class="section">
+    <h2>Üçüncü Taraf Servisler</h2>
+    <p>Uygulama çalışması sırasında aşağıdaki üçüncü taraf hizmetlerle entegrasyon yapılmaktadır:</p>
+    <ul>
+      <li><strong>Google / YouTube API:</strong> Video yükleme ve kimlik doğrulama için. Google’ın gizlilik politikası ve kullanım şartları ayrı olarak geçerlidir.</li>
+      <li><strong>n8n:</strong> İş akışlarını çalıştırmak ve otomasyonu sağlamak için. n8n credential ve çalışma mantığı uygulanır.</li>
+      <li><strong>Hostinger:</strong> VPS üzerinde barındırma ve sunucu hizmetleri.</li>
+    </ul>
+    <p>Bu üçüncü taraflar kendi gizlilik politikalarından sorumludur; uygulamamız yalnızca gerekli API çağrılarını yapar.</p>
+  </section>
+
+  <section class="section">
+    <h2>Kullanıcı Hakları</h2>
+    <p>Kullanıcı olarak aşağıdaki haklara sahipsiniz:</p>
+    <ul>
+      <li>Kişisel bilgilerinizin erişimini talep etme.</li>
+      <li>Yanlış bilgi varsa düzeltilmesini isteme.</li>
+      <li>Verilerinizin silinmesini talep etme (uygulama kapsamında saklanan veriler için mümkün olan durumlarda).</li>
+    </ul>
+    <p>Bu talepler için lütfen aşağıdaki iletişim bilgileri üzerinden bize ulaşın.</p>
+  </section>
+
+  <section class="section">
+    <h2>Çerezler</h2>
+    <p>Uygulama doğrudan geniş çaplı çerez takibi yapmaz; ancak n8n veya uygulama arayüzü oturum yönetimi için tarayıcı çerezleri/kullanıcı oturum mekanizmaları kullanabilir. Kendi sitesinde veya eğer web ön yüzü varsa, çerez kullanımı hakkında ek bildirimler gösterilebilir.</p>
+  </section>
+
+  <section class="section">
+    <h2>Gizlilik Politikası Değişiklikleri</h2>
+    <p>Bu politika zaman içinde güncellenebilir. Önemli değişiklikler yapılırsa, sayfanın üstündeki “Son güncelleme” tarihini güncelleyerek bilgilendirme yapılacaktır.</p>
+  </section>
+
+  <section class="section">
+    <h2>İletişim</h2>
+    <p>Gizliliğinizle ilgili sorularınız veya veri erişim/düzeltme/silme talepleriniz için lütfen bizimle iletişime geçin:</p>
+    <p><strong>E-posta:</strong> <a href="mailto:svgonb@gmail.com">svgonb@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>[Şirket/Proje Adı] · Tüm hakları saklıdır.</p>
+    <p class="small">Bu belge bilgilendirme amaçlıdır ve hukuki tavsiye yerine geçmez. Resmi uyumluluk gereksinimleriniz (ör. KVKK, GDPR vb.) için bir hukuk uzmanına danışmanızı öneririz.</p>
+  </footer>
+</body>
+</html>
